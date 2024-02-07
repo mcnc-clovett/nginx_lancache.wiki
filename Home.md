@@ -1,1 +1,1 @@
-Welcome to the nginx_lancache wiki!
+This wiki goes over various aspects of the cache server, including its set up steps as well as different setting that can be tweaked.
