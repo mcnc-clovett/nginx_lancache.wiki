@@ -71,7 +71,7 @@ Then enter the local domain name for your network and click `Continue`:
 
 <img width="600" alt="Domain name config" src="https://github.com/mcnc-clovett/nginx_lancache/assets/57356081/749c13d4-977d-4d9b-a5ae-c3b20041fe85">
 
-You must now create a "root" user password. Please make this password secure and store it safely. This "root" account is the administrative account for the server. Once you have confirmed your password, click Continue:
+You must now create a "root" user password. Please make this password secure and store it safely. This "root" account is the administrative account for the server. Once you have confirmed your password, click `Continue`:
 
 <img width="600" alt="Root password config" src="https://github.com/mcnc-clovett/nginx_lancache/assets/57356081/c51389e2-9e7c-43f3-a153-ab8cc7316427">
 
@@ -89,7 +89,7 @@ Now assign a secure password for this new account and click `Continue`:
 
 The next page is time zone selection. Select your local timezone and click `Continue`.
 
-Now you should be presented with the `Partition disks` page. For ease of expanding the storage space later, if needed, choose `Guided - use entire disk and set up LVM`, then click Continue:
+Now you should be presented with the `Partition disks` page. For ease of expanding the storage space later, if needed, choose `Guided - use entire disk and set up LVM`, then click `Continue`:
 
 <img width="600" alt="Partition disks selection" src="https://github.com/mcnc-clovett/nginx_lancache/assets/57356081/23960ba6-5cde-449d-83a1-7bf538d7a1ac">
 
