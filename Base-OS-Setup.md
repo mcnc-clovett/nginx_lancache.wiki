@@ -1,7 +1,7 @@
 # Prerequisites
 
 * Linux distributions supported:
-  * Debian 12 (preferred)
+  * Debian 13 (preferred)
   * Ubuntu 22.04 LTS
 * Hardware (or VM) minimum requirements:
   * 2 CPU cores
@@ -10,7 +10,7 @@
   * Gigabit ethernet (multi gig preferred) connected
 * A static IP address
 
-# Debian 12 Setup
+# Debian 13 Setup
 
 Let's walk through the setup of our base operating system, Debian Linux.
 
@@ -35,7 +35,7 @@ Once you have the ISO written to your USB drive, insert the USB into your chosen
 
 ## Operating System Installation
 
-Once you boot or new server via the installation media, you should be presented with a screen similar to the following:
+Once you boot your new server via the installation media, you should be presented with a screen similar to the following:
 
 <img width="600" alt="Grub Boot" src="https://github.com/mcnc-clovett/nginx_lancache/assets/57356081/cc169177-54ff-4f10-a8df-332a193b20ad">
 
